@@ -21,6 +21,7 @@ https://community.chocolatey.org/packages?q=
 ```
 choco install leagueoflegends osu streamlabs-obs obs-studio blender minecraft-launcher ubisoft-connect unityhub blitz.gg overwolf epicgameslauncher spotify razer-synapse-3 icue steam lghub -a
 ```
+_Some will fail due to errors; I will include them in the list below as well_
 * Install the remaining programs:
 > - Valorant
 > - Rocket League
