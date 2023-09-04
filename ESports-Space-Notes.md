@@ -21,4 +21,15 @@ https://community.chocolatey.org/packages?q=
 ```
 choco install leagueoflegends osu streamlabs-obs obs-studio blender minecraft-launcher ubisoft-connect unityhub blitz.gg overwolf epicgameslauncher spotify razer-synapse-3 icue steam lghub -a
 ```
+* Install the remaining programs:
+> - Valorant
+> - Rocket League
+> - CSGO
+> - Overwatch
+> - R6
+> - Apex Legends
+> - Master Plus
+> - Bakkes Mod
+> - Lunar Client
+> - Battle.net
 
