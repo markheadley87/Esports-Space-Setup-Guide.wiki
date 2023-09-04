@@ -33,5 +33,8 @@ _Some will fail due to errors; I will include them in the list below as well_
 > - Bakkes Mod
 > - Lunar Client
 > - Battle.net
+> - Unityhub
+> - Ubisoft Connect
+> - Overwolf/Insights.gg
 
 
