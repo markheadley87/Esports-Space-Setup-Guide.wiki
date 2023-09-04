@@ -24,8 +24,31 @@ choco install leagueoflegends streamlabs-obs obs-studio blender minecraft-launch
 _Some will fail due to errors; I will include them in the list below as well_
 * Install the remaining programs (Not actual games, but their installers will be installed) with this script:
 ```
+# Define the path to the osu! executable
+$osuExecutable = "C:\Program Files (x86)\osu!\osu!.exe"
 
+# Check if the osu! executable exists
+if (Test-Path $osuExecutable) {
+    # Run osu! with the -uninstall flag
+    Write-Host "Uninstalling osu!..."
+    Start-Process -Wait -FilePath $osuExecutable -ArgumentList "-uninstall"
+    Write-Host "osu! has been uninstalled."
+} else {
+    Write-Host "osu! executable not found. Please uninstall osu! manually."
+}
+
+# Change to the directory containing the installers
+Set-Location "E:\Installers"
+
+# Sequentially install each program
+1..7 | ForEach-Object {
+    Start-Process -FilePath "$_.exe" -Wait
+}
+
+# Inform when all programs are installed
+Write-Output "All programs installed!"
 ```
+* _Thanks ChatBot!_
 > - Valorant
 > - Rocket League
 > - CSGO
