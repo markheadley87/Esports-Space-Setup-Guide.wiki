@@ -47,6 +47,13 @@ Set-Location "E:\Installers"
 
 # Inform when all programs are installed
 Write-Output "All programs installed!"
+
+write-host "Press any key to continue..."
+[void][System.Console]::ReadKey($true)
+
+# Restart the computer
+Write-Host "Restarting the computer..."
+Restart-Computer -Force
 ```
 * _Thanks ChatBot!_
 * Here is a list of what should now be installed on the computer after running choco
