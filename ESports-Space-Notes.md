@@ -10,4 +10,10 @@
 * Login to the PC as an administrator
 * Open Powershell as an administrator
 * Run this command
-```Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))```
+```
+Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))
+```
+* Once verified that it is installed, open the whitelisted programs spreadsheet and locate all software you can on this website from chocolatey
+```
+https://community.chocolatey.org/packages?q=
+```
