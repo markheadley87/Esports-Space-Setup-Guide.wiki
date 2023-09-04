@@ -49,6 +49,7 @@ Set-Location "E:\Installers"
 Write-Output "All programs installed!"
 ```
 * _Thanks ChatBot!_
+* Here is a list of what should now be installed on the computer after running choco
 > - Valorant
 > - Rocket League
 > - CSGO
