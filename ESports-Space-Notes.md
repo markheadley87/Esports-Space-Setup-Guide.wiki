@@ -19,6 +19,21 @@ https://community.chocolatey.org/packages?q=
 ```
 * Here is a list of programs on the whitelist that I found on Chocolatey, there may be some that I am missing once I am gone.
 ```
-* 
+- choco install leagueoflegends -y
+- choco install osu -y
+ -choco install streamlabs-obs -y
+ -choco install obs-studio -y
+- choco install blender -y
+- choco install minecraft-launcher -y
+- choco install ubisoft-connect -y
+- choco install unityhub -y
+- choco install blitz.gg -y
+- choco install overwolf -y
+- choco install epicgameslauncher -y
+- choco install spotify -y
+- choco install razer-synapse-3 -y
+- choco install icue -y
+- choco install steam -y
+- choco install lghub -y
 ```
 
