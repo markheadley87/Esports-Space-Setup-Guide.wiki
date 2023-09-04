@@ -36,5 +36,6 @@ _Some will fail due to errors; I will include them in the list below as well_
 > - Unityhub
 > - Ubisoft Connect
 > - Overwolf/Insights.gg
+* As always, make sure to check that all the programs were installed correctly
 
 
