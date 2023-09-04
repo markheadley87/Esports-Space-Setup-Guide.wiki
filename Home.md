@@ -19,16 +19,20 @@ https://community.chocolatey.org/packages?q=
 ```
 * Here is a list of programs on the whitelist that I found on Chocolatey, there may be some that I am missing once I am gone.
 ```
-choco install leagueoflegends osu streamlabs-obs obs-studio blender minecraft-launcher ubisoft-connect unityhub blitz.gg overwolf epicgameslauncher spotify razer-synapse-3 icue steam lghub -a
+choco install leagueoflegends streamlabs-obs obs-studio blender minecraft-launcher ubisoft-connect unityhub blitz.gg overwolf epicgameslauncher spotify razer-synapse-3 icue steam lghub -a
 ```
 _Some will fail due to errors; I will include them in the list below as well_
-* Install the remaining programs:
+* Install the remaining programs (Not actual games, but their installers will be installed) with this script:
+```
+
+```
 > - Valorant
 > - Rocket League
 > - CSGO
 > - Overwatch
 > - R6
 > - Apex Legends
+> - OSU
 > - Master Plus
 > - Bakkes Mod
 > - Lunar Client
