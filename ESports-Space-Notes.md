@@ -1,0 +1,13 @@
+# My Personal ESports Space Notes
+
+***
+
+### I wrote this to make things easier on myself
+
+***
+
+### Installing whitelisted programs:
+* Login to the PC as an administrator
+* Open Powershell as an administrator
+* Run this command
+```Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))```
