@@ -60,17 +60,17 @@ Restart-Computer -Force
 > - Valorant
 > - Rocket League
 > - CSGO
-> - Overwatch ✓
+> - Overwatch 
 > - R6
 > - Apex Legends
-> - OSU ✓
-> - Master Plus ✓
-> - Bakkes Mod ✓
-> - Lunar Client ✓
-> - Battle.net ✓
-> - Unityhub ✓
+> - OSU 
+> - Master Plus 
+> - Bakkes Mod 
+> - Lunar Client 
+> - Battle.net 
+> - Unityhub 
 > - Ubisoft Connect
-> - Overwolf/Insights.gg ✓
+> - Overwolf/Insights.gg 
 * As always, make sure to check that all the programs were installed correctly
 
 
