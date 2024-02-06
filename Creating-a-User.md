@@ -46,7 +46,7 @@
 ![image](https://github.com/markheadley87/Esports-Space-Setup-Guide/assets/71234063/8bc8b904-e8d1-4f75-a369-22693c8a2f61)
 
 * Input the user's last name, and press enter. 
-* The window should go away, ask the user to login with their firstname.lastname (In the screenshot example, it would be: john.doe)
+* The window should go away, ask the user to login with their ```firstname.lastname``` (In the screenshot example, it would be: ```john.doe```)
 * Each user is pre-provided with a password that will be forcefully changed by the user once logged in.
 
 ***
