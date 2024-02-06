@@ -49,6 +49,15 @@
 * The window should go away, ask the user to login with their firstname.lastname (In the screenshot example, it would be: john.doe)
 * Each user is pre-provided with a password that will be forcefully changed by the user once logged in.
 
+***
+
+# If the script is broken or lost
+
+
+***
+
+
+
 
 
 
