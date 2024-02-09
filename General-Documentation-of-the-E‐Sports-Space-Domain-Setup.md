@@ -11,7 +11,7 @@
 
 ## Part 2a
 
-### Getting a windows server
+### Getting a Windows Server
 
 * After getting the "O.K" with Christian that I could move forward with this project, I thought of the easiest way to at least get a proof of concept down, Connecting something similar to a mini-pc (with windows server 2022 on it) onto the same network as all the other PC's and join a few to the Domain.
 * While on my shift at the space, I found a couple old gaming PC's in the closet that weren't in use and quickly got permission to use one for a startup server. 
@@ -35,7 +35,7 @@
 
 ## Step 2c
 
-### Installing active directory.
+### Installing Active Directory
 
 * Before installing AD, I sysprepped the system to disable automatic updates, etc, like we have done in our SYS-480 course (Done by pressing F3 at the user creation screen of windows installer, then opening a powershell window once on the desktop then entering ```sconfig```).
 * Once sysprepped, reboot into the main device through the user I created during the sysprep phase.
